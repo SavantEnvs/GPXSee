@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<map xmlns="http://www.gpxsee.org/map/1.7" type="WMS">
+	<name>WMS test</name>
+	<url>https://example.invalid/wms</url>
+	<layer>topo</layer>
+	<style>default</style>
+	<format>image/jpeg</format>
+	<crs axis="yx">EPSG:4326</crs>
+	<dimension id="TIME">2020-01-01</dimension>
+	<header name="Referer">https://example.invalid/</header>
+	<authorization username="user" password="pass"/>
+	<tile size="512" pixelRatio="2"/>
+</map>

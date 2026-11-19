@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<map xmlns="http://www.gpxsee.org/map/1.7" type="QuadTiles">
+	<name>Quad</name>
+	<url>https://example.invalid/$quadkey.jpeg</url>
+	<url>https://example.invalid/b/$quadkey.jpeg</url>
+	<tile size="256"/>
+	<tile size="512"/>
+</map>

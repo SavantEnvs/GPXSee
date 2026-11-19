@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<map xmlns="http://www.gpxsee.org/map/1.7" type="TMS">
+	<name>TMS two layers</name>
+	<url>https://a.example.invalid/$z/$x/$y.png</url>
+	<url>https://b.example.invalid/$z/$x/$y.pbf</url>
+	<tile size="256"/>
+	<tile type="vector" size="512" vectorLayers="water,roads"/>
+	<zoom min="3" max="12"/>
+	<bounds left="-10" right="30" top="60" bottom="35"/>
+</map>

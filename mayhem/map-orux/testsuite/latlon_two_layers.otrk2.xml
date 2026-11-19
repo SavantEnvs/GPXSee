@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<OruxTracker xmlns="http://oruxtracker.com/app/res/calibration" versionCode="3.0">
+<MapCalibration layers="true" layerLevel="0">
+<MapName><![CDATA[Two layers]]></MapName>
+<OruxTracker xmlns="http://oruxtracker.com/app/res/calibration" versionCode="2.1">
+<MapCalibration layers="false" layerLevel="10">
+<MapName><![CDATA[Two layers 10]]></MapName>
+<MapChunks xMax="2" yMax="2" datum="WGS84" projection="Latitude/Longitude" img_height="256" img_width="256" file_name="Two layers" />
+<MapDimensions height="512" width="512" />
+<MapBounds minLat="49.0" maxLat="50.0" minLon="14.0" maxLon="15.0" />
+<CalibrationPoints>
+<CalibrationPoint corner="TL" lon="14.0" lat="50.0" />
+<CalibrationPoint corner="BR" lon="15.0" lat="49.0" />
+<CalibrationPoint corner="TR" lon="15.0" lat="50.0" />
+<CalibrationPoint corner="BL" lon="14.0" lat="49.0" />
+</CalibrationPoints>
+</MapCalibration>
+</OruxTracker>
+<OruxTracker xmlns="http://oruxtracker.com/app/res/calibration" versionCode="2.1">
+<MapCalibration layers="false" layerLevel="11">
+<MapName><![CDATA[Two layers 11]]></MapName>
+<MapChunks xMax="4" yMax="4" datum="WGS84" projection="Latitude/Longitude" img_height="256" img_width="256" file_name="Two layers" />
+<MapDimensions height="1024" width="1024" />
+<CalibrationPoints>
+<CalibrationPoint corner="TL" lon="14.0" lat="50.0" />
+<CalibrationPoint corner="BR" lon="15.0" lat="49.0" />
+<CalibrationPoint corner="TR" lon="15.0" lat="50.0" />
+<CalibrationPoint corner="BL" lon="14.0" lat="49.0" />
+</CalibrationPoints>
+</MapCalibration>
+</OruxTracker>
+</MapCalibration>
+</OruxTracker>

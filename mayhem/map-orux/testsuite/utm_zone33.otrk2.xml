@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<OruxTracker xmlns="http://oruxtracker.com/app/res/calibration" versionCode="2.1">
+<MapCalibration layers="false" layerLevel="14">
+<MapName><![CDATA[UTM 33]]></MapName>
+<MapChunks xMax="3" yMax="2" datum="WGS 84" projection="UTM,33" img_height="512" img_width="512" file_name="utm33" />
+<MapDimensions height="1024" width="1536" />
+<CalibrationPoints>
+<CalibrationPoint corner="TL" lon="14.40" lat="50.10" />
+<CalibrationPoint corner="BR" lon="14.50" lat="50.05" />
+<CalibrationPoint corner="TR" lon="14.50" lat="50.10" />
+<CalibrationPoint corner="BL" lon="14.40" lat="50.05" />
+</CalibrationPoints>
+</MapCalibration>
+</OruxTracker>

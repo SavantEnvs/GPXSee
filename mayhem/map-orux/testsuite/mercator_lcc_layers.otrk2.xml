@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<OruxTracker xmlns="http://oruxtracker.com/app/res/calibration" versionCode="3.0">
+<MapCalibration layers="true" layerLevel="0">
+<MapName><![CDATA[Projections]]></MapName>
+<OruxTracker versionCode="2.1">
+<MapCalibration layers="false" layerLevel="8">
+<MapChunks xMax="1" yMax="1" datum="WGS84" projection="Mercator Ellipsoidal,10.0" img_height="256" img_width="256" file_name="merc" />
+<CalibrationPoints>
+<CalibrationPoint corner="TL" lon="5.0" lat="55.0" />
+<CalibrationPoint corner="BR" lon="15.0" lat="45.0" />
+</CalibrationPoints>
+</MapCalibration>
+</OruxTracker>
+<OruxTracker versionCode="2.1">
+<MapCalibration layers="false" layerLevel="9">
+<MapChunks xMax="2" yMax="2" datum="WGS84" projection="Lambert Conformal Conic,50.0,10.0,48.0,52.0,0.0,0.0" img_height="256" img_width="256" file_name="lcc" />
+<CalibrationPoints>
+<CalibrationPoint corner="TL" lon="5.0" lat="55.0" />
+<CalibrationPoint corner="BR" lon="15.0" lat="45.0" />
+<CalibrationPoint corner="BL" lon="5.0" lat="45.0" />
+</CalibrationPoints>
+</MapCalibration>
+</OruxTracker>
+</MapCalibration>
+</OruxTracker>

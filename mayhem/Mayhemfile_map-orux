@@ -1,0 +1,9 @@
+project: savantenvs/GPXSee
+target: map-orux
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/map-orux/testsuite
+cmds:
+  - cmd: /mayhem/mayhem/out/map-orux
+    libfuzzer: true
+    timeout: 10
